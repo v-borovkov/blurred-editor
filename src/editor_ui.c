@@ -5,6 +5,13 @@ static void update_tab_and_status(EditorState *state)
     if (!state)
         return;
 
+    if (state->tab_bar)
+    {
+        GtkWidget *row = gtk_widget_get_parent(state->tab_bar);
+        if (row)
+            gtk_widget_set_visible(row, state->tabs && state->tabs->len > 1);
+    }
+
     for (guint i = 0; state->tabs && i < state->tabs->len; i++)
     {
         EditorTab *t = g_ptr_array_index(state->tabs, i);
