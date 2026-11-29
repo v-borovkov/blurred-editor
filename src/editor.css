@@ -86,3 +86,9 @@ window.theme-light tooltip, window.theme-light tooltip.background {
     color: #181C24;
     border: 1px solid rgba(24, 28, 36, 0.16);
 }
+
+scrolledwindow undershoot, scrolledwindow overshoot, scrolledwindow junction {
+    background: none;
+    border: none;
+    box-shadow: none;
+}
