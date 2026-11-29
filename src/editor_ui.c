@@ -671,19 +671,17 @@ gtk_box_append(GTK_BOX(header), win_ctrl);
 gtk_window_handle_set_child(GTK_WINDOW_HANDLE(wh), header);
 gtk_box_append(GTK_BOX(root), wh);
 /* Tab Bar */
-GtkWidget *tab_row = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 6);
-gtk_widget_set_margin_start(tab_row, 16);
-gtk_widget_set_margin_end(tab_row, 16);
-GtkWidget *tscroll = gtk_scrolled_window_new();
-gtk_scrolled_window_set_policy(GTK_SCROLLED_WINDOW(tscroll), GTK_POLICY_AUTOMATIC, GTK_POLICY_NEVER);
-gtk_widget_set_hexpand(tscroll, TRUE);
+GtkWidget *tab_row = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 8);
+gtk_widget_set_margin_start(tab_row, 18);
+gtk_widget_set_margin_end(tab_row, 18);
+gtk_widget_set_margin_top(tab_row, 10);
 GtkWidget *tbar = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 6);
-gtk_scrolled_window_set_child(GTK_SCROLLED_WINDOW(tscroll), tbar);
+gtk_widget_set_hexpand(tbar, TRUE);
 state->tab_bar = tbar;
 GtkWidget *close_tab_btn = gtk_button_new_with_label("Close Tab");
 gtk_widget_add_css_class(close_tab_btn, "editor-tab-btn");
 g_signal_connect(close_tab_btn, "clicked", G_CALLBACK(on_close_tab_clicked), state);
-gtk_box_append(GTK_BOX(tab_row), tscroll);
+gtk_box_append(GTK_BOX(tab_row), tbar);
 gtk_box_append(GTK_BOX(tab_row), close_tab_btn);
 gtk_box_append(GTK_BOX(root), tab_row);
 /* Collapsible Find & Replace Bar */
