@@ -1,0 +1,74 @@
+window.blurred-editor-window { background-color: transparent; }
+.editor-root-box { padding: 14px 34px 20px 34px; }
+.editor-title { font-size: 14px; font-weight: 800; color: #F4F7FC; }
+.editor-status-lbl { font-size: 11px; font-weight: 700; color: rgba(242, 245, 252, 0.65); }
+button.editor-win-btn {
+min-height: 30px; min-width: 30px; padding: 0;
+border: 2px solid transparent; border-radius: 999px;
+background-color: #3a4152;
+background-image: linear-gradient(145deg, #4e586e 0%, #313847 100%),
+linear-gradient(145deg, rgba(135, 150, 178, 0.55) 0%, rgba(28, 33, 44, 0.85) 100%);
+background-origin: border-box; background-clip: padding-box, border-box;
+box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.22), 2px 3px 6px rgba(12, 15, 22, 0.45);
+}
+button.editor-win-btn:hover {
+background-image: linear-gradient(145deg, #566178 0%, #3a4254 100%),
+linear-gradient(145deg, @accent_start 0%, @accent_mid 55%, @accent_end 100%);
+}
+.editor-win-ctrl > button.editor-win-btn:first-child image { color: #f0a52a; }
+.editor-win-ctrl > button.editor-win-btn:nth-child(2) image { color: #2ecc71; }
+.editor-win-ctrl > button.editor-win-btn:last-child image { color: #ff5f56; }
+button.editor-pill-btn {
+border-radius: 999px; padding: 5px 14px; font-size: 12px; font-weight: 700; color: #F4F7FC;
+border: 2px solid transparent; background-color: #3a4152;
+background-image: linear-gradient(145deg, #4e586e 0%, #313847 100%),
+linear-gradient(145deg, rgba(135, 150, 178, 0.55) 0%, rgba(28, 33, 44, 0.85) 100%);
+background-origin: border-box; background-clip: padding-box, border-box;
+}
+button.editor-pill-btn:hover {
+background-image: linear-gradient(145deg, #566178 0%, #3a4254 100%),
+linear-gradient(145deg, @accent_start 0%, @accent_mid 55%, @accent_end 100%);
+}
+button.editor-primary-btn {
+border-radius: 999px; padding: 5px 16px; font-size: 12px; font-weight: 800; color: #ffffff;
+border: 2px solid transparent;
+background-image: linear-gradient(135deg, @accent_start 0%, @accent_mid 55%, @accent_end 100%),
+linear-gradient(135deg, rgba(255, 255, 255, 0.45) 0%, @accent_end 100%);
+background-origin: border-box; background-clip: padding-box, border-box;
+}
+button.editor-tab-btn {
+border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 700;
+color: rgba(242, 245, 252, 0.72); background-color: rgba(255, 255, 255, 0.06);
+border: 1px solid rgba(255, 255, 255, 0.10);
+}
+button.editor-tab-btn.active, button.editor-tab-btn:hover {
+color: #F4F7FC; background-color: rgba(255, 255, 255, 0.14); border-color: @accent_mid;
+}
+textview.editor-text-view, textview.editor-text-view text {
+background-color: transparent;
+color: #F4F7FC;
+font-size: 14px;
+caret-color: @accent_mid;
+}
+window.theme-light .editor-title, window.theme-light button.editor-pill-btn,
+window.theme-light button.editor-tab-btn.active { color: #181C24; }
+window.theme-light .editor-status-lbl, window.theme-light button.editor-tab-btn { color: rgba(24, 28, 36, 0.68); }
+window.theme-light textview.editor-text-view, window.theme-light textview.editor-text-view text { color: #181C24; }
+window.theme-light button.editor-pill-btn, window.theme-light button.editor-win-btn {
+background-color: #eef1f7;
+background-image: linear-gradient(145deg, #ffffff 0%, #e4e8f0 100%),
+linear-gradient(145deg, rgba(160, 172, 194, 0.70) 0%, rgba(110, 122, 146, 0.85) 100%);
+}
+
+popover contents {
+    background-color: #252a37;
+    color: #F4F7FC;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 14px;
+    padding: 6px;
+}
+window.theme-light popover contents {
+    background-color: #ffffff;
+    color: #181C24;
+    border: 1px solid rgba(24, 28, 36, 0.16);
+}

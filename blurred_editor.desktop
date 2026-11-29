@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Blurred Editor
+Comment=Frosted Superellipse Multi-Tab Text & Code Editor
+Exec=blurred_editor %F
+Icon=/usr/local/share/icons/hicolor/scalable/apps/blurred_editor.svg
+MimeType=text/plain;text/x-csrc;text/x-chdr;text/x-python;application/json;text/markdown;
+Categories=Utility;TextEditor;Development;
+Terminal=false
+StartupWMClass=com.github.blurrededitor
