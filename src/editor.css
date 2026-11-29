@@ -72,3 +72,16 @@ window.theme-light popover contents {
     color: #181C24;
     border: 1px solid rgba(24, 28, 36, 0.16);
 }
+
+tooltip, tooltip.background {
+    background-color: #252a37;
+    color: #F4F7FC;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 10px;
+    padding: 4px 10px;
+}
+window.theme-light tooltip, window.theme-light tooltip.background {
+    background-color: #ffffff;
+    color: #181C24;
+    border: 1px solid rgba(24, 28, 36, 0.16);
+}
