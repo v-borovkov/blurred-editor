@@ -424,7 +424,7 @@ static gboolean detect_resize_edge(GtkWidget *window, double x, double y, GdkSur
 {
     int w = gtk_widget_get_width(window);
     int h = gtk_widget_get_height(window);
-    const double margin = 24.0;
+    const double margin = 10.0;
     if (gtk_window_is_maximized(GTK_WINDOW(window)))
         return FALSE;
 
